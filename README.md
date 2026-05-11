@@ -14,99 +14,114 @@
 <br/>
 
 TaskFlow is a collaborative task management platform focused on  
-organization, productivity, and team workflow automation.
+organization, productivity, and workflow automation.
 
-Built as a university project for  
+Built using **ASP.NET & C#** as part of the university course  
 **“Dezvoltarea aplicațiilor web în limbajul C#”**
 
 </div>
 
 ---
 
-# ✨ Overview
+# ✨ About The Project
 
-TaskFlow was designed to simulate a modern project management environment where teams can collaborate efficiently inside dedicated projects.
+TaskFlow was designed to simulate a modern project management environment where teams can collaborate efficiently inside dedicated workspaces.
 
-The application allows users to create projects, manage tasks, assign members, communicate through task comments, and receive notifications for important events happening across the platform.
+The platform allows users to create projects, manage tasks, assign members, communicate through comments, and monitor project activity in a centralized system.
 
-What makes TaskFlow stand out is the integrated AI system capable of generating project summaries based on the current state of the project and implemented functionality.
+In addition to the classic project management features, TaskFlow also integrates an AI-powered summary system capable of generating dynamic overviews for each project.
+
+The main goal of the application was to combine organization, collaboration, and automation into a clean and scalable web platform.
 
 ---
 
-# 🧠 Core Functionality
+# 🚀 Main Features
 
-### 📂 Project Management
+## 📂 Project Management
 
-Every project acts as an isolated workspace where teams can organize their activity, monitor progress, and coordinate development efficiently.
+Each project acts as an independent workspace where teams can organize their workflow and track progress.
 
-Project Managers have complete control over:
-- project members
-- tasks
-- workflow organization
+Project Managers can:
+- create and manage projects
+- add or remove members
+- organize project structure
+- manage all project-related activity
+
+---
+
+## ✅ Task Management System
+
+TaskFlow provides a complete task management workflow.
+
+Users can:
+- create tasks
+- edit and delete tasks
+- assign tasks to members
+- manage task statuses and priorities
+- track project progress efficiently
+
+The task system was designed to resemble real-world productivity platforms used in collaborative environments.
+
+---
+
+## 💬 Comment System & Notifications
+
+Every task contains its own dedicated comment section, allowing members to communicate directly inside the workflow.
+
+To improve collaboration, the application also includes a notification & inbox system.
+
+Users receive notifications for:
+- new comments
+- important task updates
 - project activity
-
----
-
-### ✅ Task System
-
-Tasks represent the core element of the platform.
-
-Inside each project, users can:
-- create and assign tasks
-- edit task information
-- track progress
-- organize work using statuses and priorities
-- collaborate directly through comments
-
-The goal was to create a workflow similar to modern industry project management platforms.
-
----
-
-### 💬 Collaboration & Notifications
-
-To improve communication between members, every task includes its own comment section.
-
-TaskFlow also includes an inbox & notification system that informs users about:
-- comments
-- task updates
-- important project activity
 - interactions related to their account
 
-This creates a much more dynamic and interactive experience for team collaboration.
+This creates a much more responsive and interactive user experience.
 
 ---
 
-# 🤖 AI Generated Project Summaries
+# 🤖 AI Project Summary System
 
-One of the most interesting features implemented in TaskFlow is the AI-powered project summary system.
+One of the core functionalities of TaskFlow is the integrated AI summary generator.
 
-For every project, the AI can generate a summary describing:
-- what has been implemented so far
-- the current state of the project
-- overall progress and activity
+For every project, the AI system can generate summaries describing:
+- implemented functionality
+- overall project progress
+- current development state
+- recent activity and evolution
 
-Generated summaries are automatically stored and kept until a new summary generation is requested.
+Generated summaries are automatically stored and remain available until a new summary generation is requested.
 
-This functionality was designed to simulate intelligent project tracking systems used in modern productivity tools.
+This feature was implemented to simulate intelligent project monitoring systems used in modern productivity applications.
 
 ---
 
-# 👑 Role Based Access Control
+# 👑 Role-Based Access Control
 
-TaskFlow uses a role-based permission system.
+TaskFlow uses a structured permission system based on user roles.
 
-### 🛠️ Application Admin
-The administrator has access to a dedicated control panel with complete platform management capabilities, including:
-- member management
+## 🛠️ Application Admin
+
+The application administrator has access to a dedicated control panel with complete platform management capabilities:
+- user management
 - project moderation
 - task deletion
 - comment moderation
-- overall platform control
+- platform-wide administrative control
 
-### 📋 Project Manager
-Project Managers have administrative control only over the projects they own and manage.
+---
 
-This separation creates a structured and scalable permission system inside the application.
+## 📋 Project Manager
+
+Project Managers have administrative access only to the projects they own and coordinate.
+
+This includes:
+- member management
+- task management
+- workflow organization
+- monitoring project activity
+
+The separation between global administrators and project managers creates a scalable and secure permission architecture.
 
 ---
 
@@ -151,7 +166,7 @@ This separation creates a structured and scalable permission system inside the a
 # Clone repository
 git clone https://github.com/your-username/taskflow.git
 
-# Open the solution in Visual Studio
+# Open solution in Visual Studio
 
 # Configure appsettings.json connection string
 
@@ -162,14 +177,14 @@ git clone https://github.com/your-username/taskflow.git
 
 ---
 
-# 🚀 Future Improvements
+# 🎯 Project Goals
 
-- Real-time collaboration
-- Team chat integration
-- File attachments
-- AI-generated task recommendations
-- Activity analytics
-- Calendar & scheduling integration
+TaskFlow was developed with the objective of creating a modern collaborative platform focused on:
+- efficient project organization
+- scalable task management
+- user collaboration
+- workflow optimization
+- intelligent automation using AI
 
 ---
 
